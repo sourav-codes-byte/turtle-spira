@@ -3,7 +3,6 @@ t = turtle.Turtle()
 s = turtle.Screen()
 s.bgcolor("black")
 
-# Turtle সেটিংস
 t.width(3)
 t.speed(0)  
 
